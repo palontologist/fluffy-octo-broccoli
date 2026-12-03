@@ -51,6 +51,7 @@ export function Footer() {
           <div className="space-y-3">
             <h2 className="font-mono text-[11px] uppercase tracking-wider text-neutral-500">Start</h2>
             <a className="block text-neutral-400 transition-colors hover:text-white" href="https://play.google.com/apps/internaltest/4699935012830144337" target="_blank" rel="noopener noreferrer">Join the Android beta</a>
+            <a className="block text-neutral-400 transition-colors hover:text-white" href="https://github.com/palontologist/greta-productivity-agent" target="_blank" rel="noopener noreferrer">Greta Desktop (GitHub)</a>
             <Link className="block text-neutral-400 transition-colors hover:text-white" href="/products">Open Impact Brain</Link>
             <Link className="block text-neutral-400 transition-colors hover:text-white" href="/privacy">Privacy Policy</Link>
           </div>
