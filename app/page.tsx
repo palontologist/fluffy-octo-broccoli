@@ -353,6 +353,25 @@ export default function Home() {
         </a>
       </div>
 
+      {/* Desktop Section */}
+      <div className="glass-card mt-6 w-full max-w-3xl rounded-3xl p-6 sm:p-8 space-y-5 text-center">
+        <div className="space-y-3">
+          <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-emerald-400">Desktop · Early prototype</div>
+          <h2 className="text-2xl sm:text-3xl font-serif text-white">Greta Productivity Agent</h2>
+          <p className="text-sm text-neutral-400 max-w-2xl mx-auto">
+            An Electron desktop companion for mission-aligned productivity. It passively logs active window context locally, gives you push-to-talk AI with screen awareness, and helps reconstruct what you worked on. Early prototype — follow development on GitHub.
+          </p>
+        </div>
+        <a
+          href="https://github.com/palontologist/greta-productivity-agent"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center rounded-full border border-white/12 bg-white/[0.02] px-6 py-3 text-sm font-medium text-neutral-200 transition-all duration-200 hover:border-white/20 hover:bg-white/[0.05] hover:text-white"
+        >
+          View on GitHub →
+        </a>
+      </div>
+
     </main>
   );
 }

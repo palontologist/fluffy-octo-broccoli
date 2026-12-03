@@ -148,6 +148,25 @@ export default function ProductsPage() {
           </div>
         </section>
 
+        {/* Desktop */}
+        <section className="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+          <div className="max-w-2xl space-y-3">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-400">Desktop · Early prototype</p>
+            <h2 className="font-serif text-3xl text-white sm:text-4xl">Greta Productivity Agent</h2>
+            <p className="text-sm leading-relaxed text-neutral-400 sm:text-base">
+              A desktop companion in the Greta ecosystem. It lives in your system tray, passively logs active window context to local SQLite, and uses push-to-talk AI with screen awareness to help you reconstruct what you worked on. Early prototype — in active development.
+            </p>
+          </div>
+          <a
+            href="https://github.com/palontologist/greta-productivity-agent"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center rounded-full border border-white/12 bg-white/[0.02] px-5 py-2.5 text-sm font-medium text-neutral-200 transition-all duration-200 hover:border-white/20 hover:bg-white/[0.05] hover:text-white"
+          >
+            View on GitHub →
+          </a>
+        </section>
+
         {/* Intent */}
         <section className="glass-card rounded-3xl p-6 sm:p-8 text-center space-y-5">
           <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-emerald-400">Onboarding as intent</p>
